@@ -1,0 +1,18 @@
+export const PATHS = {
+  home: '/',
+  join: '/join',
+  profile: '/profile',
+  player: '/player',
+  leaderboard: '/leaderboard',
+  songContext: '/song-context',
+  annotation: '/annotation',
+  submissionComplete: '/submission-complete',
+  admin: '/admin',
+  adminDashboard: '/admin/dashboard',
+  adminParticipants: '/admin/participants',
+  adminActivity: '/admin/activity',
+  adminAnnotations: '/admin/annotations',
+  adminUpload: '/admin/upload',
+  adminAnalytics: '/admin/analytics',
+  adminSettings: '/admin/settings',
+}
